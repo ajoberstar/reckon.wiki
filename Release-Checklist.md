@@ -1,3 +1,1 @@
-# Release Checklist
-
 1. ...
