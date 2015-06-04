@@ -1,3 +1,3 @@
-= Release Checklist
+# Release Checklist
 
 1. ...
